@@ -109,7 +109,7 @@
           '<div class="line-item">' +
           '<img src="assets/grill2.jpg" alt="">' +
           '<div class="li-main"><h4>' + i.product.name + "</h4>" +
-          '<div class="li-sub">' + i.product.per_unit + "</div>" +
+          '<div class="li-sub">' + money(i.product.price) + " each</div>" +
           '<div class="qty"><button data-qty="' + i.product.id + ',-1" aria-label="Remove one">&minus;</button>' +
           "<span>" + i.qty + "</span>" +
           '<button data-qty="' + i.product.id + ',1" aria-label="Add one">+</button></div></div>' +
@@ -142,6 +142,19 @@
         }
       }
     }
+  }
+
+  /* Swap every solo unit for the equivalent number of Duo bundles. */
+  function applyUpsell() {
+    var solo = state.cart["grill-solo"] || 0;
+    if (solo < 2) return;
+    var pairs = Math.floor(solo / 2);
+    var remainder = solo % 2;
+    delete state.cart["grill-solo"];
+    state.cart["grill-duo"] = (state.cart["grill-duo"] || 0) + pairs;
+    if (remainder) state.cart["grill-solo"] = remainder;
+    saveCart();
+    renderCart();
   }
 
   /* ---------- drawer ---------- */
@@ -211,9 +224,13 @@
   /* ---------- events ---------- */
   function bind() {
     document.addEventListener("click", function (e) {
-      var t = e.target.closest("[data-add],[data-qty],[data-close],[data-open-cart],[data-buy],[data-close-modal]");
+      var t = e.target.closest("[data-add],[data-qty],[data-close],[data-open-cart],[data-buy],[data-close-modal],[data-upsell]");
       if (!t) return;
 
+      if (t.hasAttribute("data-upsell")) {
+        applyUpsell();
+        return;
+      }
       if (t.hasAttribute("data-add")) {
         var id = t.getAttribute("data-add");
         state.cart[id] = (state.cart[id] || 0) + 1;
