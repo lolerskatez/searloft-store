@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Searloft countertop electric grill">
+  <!-- Isometric helper: 30deg grid, x+2 : y+1 -->
+  <defs>
+    <linearGradient id="lidTop" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#948778"/>
+      <stop offset="0.45" stop-color="#786c60"/>
+      <stop offset="1" stop-color="#5f554b"/>
+    </linearGradient>
+    <linearGradient id="lidL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#544b42"/>
+      <stop offset="1" stop-color="#423a33"/>
+    </linearGradient>
+    <linearGradient id="lidR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#453d36"/>
+      <stop offset="1" stop-color="#332d27"/>
+    </linearGradient>
+    <linearGradient id="rimTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b3a594"/>
+      <stop offset="1" stop-color="#8e8172"/>
+    </linearGradient>
+    <linearGradient id="bodyL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5f554a"/>
+      <stop offset="1" stop-color="#4a4139"/>
+    </linearGradient>
+    <linearGradient id="bodyR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4e463d"/>
+      <stop offset="1" stop-color="#39322b"/>
+    </linearGradient>
+    <linearGradient id="steelTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2ece2"/>
+      <stop offset="0.5" stop-color="#cfc3b2"/>
+      <stop offset="1" stop-color="#a2957f"/>
+    </linearGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9c8f7c"/>
+      <stop offset="1" stop-color="#6f6555"/>
+    </linearGradient>
+    <radialGradient id="floor" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7a6a54" stop-opacity=".42"/>
+      <stop offset="0.5" stop-color="#7a6a54" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#7a6a54" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="450" cy="600" rx="310" ry="56" fill="url(#floor)"/>
+
+  <!-- ================= BASE BODY =================
+       footprint: 480 x 260 iso rect
+       origin O = (450, 470) -->
+  <!-- top rim (1 thin band under the lid) -->
+  <path d="M450 300 L770 460 L450 620 L130 460 Z" fill="url(#rimTop)"/>
+  <!-- left face, height 90 -->
+  <path d="M130 460 L450 620 L450 700 L130 540 Z" fill="url(#bodyL)"/>
+  <!-- right face, height 90 -->
+  <path d="M450 620 L770 460 L770 540 L450 700 Z" fill="url(#bodyR)"/>
+  <!-- bottom edges -->
+  <path d="M130 540 L450 700 L770 540" fill="none" stroke="#241f1a" stroke-width="3"/>
+  <!-- centre seam between the two visible faces -->
+  <path d="M450 620 L450 700" stroke="#241f1a" stroke-width="2.5" opacity=".65"/>
+
+  <!-- drip tray: a recessed slot high on the left face, with a pull tab -->
+  <path d="M186 520 L392 628 L392 646 L186 538 Z" fill="#2f2922"/>
+  <path d="M186 520 L392 628" stroke="#948674" stroke-width="3" stroke-linecap="round"/>
+  <path d="M276 574 L318 596 L318 616 L276 594 Z" fill="url(#steelSide)" stroke="#a2957f" stroke-width="1.5"/>
+
+  <!-- feet -->
+  <path d="M160 536 L186 549 L186 566 L160 553 Z" fill="#2b251f"/>
+  <path d="M420 696 L446 709 L446 726 L420 713 Z" fill="#262019"/>
+  <path d="M454 709 L480 696 L480 713 L454 726 Z" fill="#221d17"/>
+  <path d="M714 549 L740 536 L740 553 L714 566 Z" fill="#221d17"/>
+
+  <!-- ================= LID (sits on the rim) =================
+       lid top footprint: 480 x 260, raised so its lower edge meets the rim -->
+  <!-- lid top face -->
+  <path d="M450 190 L770 350 L450 510 L130 350 Z" fill="url(#lidTop)"/>
+  <!-- lid left face (front-left) -->
+  <path d="M130 350 L450 510 L450 620 L130 460 Z" fill="url(#lidL)"/>
+  <!-- lid right face (front-right) -->
+  <path d="M450 510 L770 350 L770 460 L450 620 Z" fill="url(#lidR)"/>
+
+  <!-- lid edge highlights -->
+  <path d="M450 190 L770 350" stroke="#b6a897" stroke-width="2.6" opacity=".85"/>
+  <path d="M450 190 L130 350" stroke="#9c8e7d" stroke-width="2.4" opacity=".7"/>
+  <path d="M130 350 L450 510 L770 350" fill="none" stroke="#2a2420" stroke-width="2" opacity=".45"/>
+
+  <!--  handle: bar lying on the lid top, attached by two bosses  -->
+  <!-- bosses -->
+  <path d="M368 300 L404 318 L404 348 L368 330 Z" fill="url(#steelSide)"/>
+  <path d="M496 318 L532 300 L532 330 L496 348 Z" fill="url(#steelSide)"/>
+  <!-- bar: a box running across the lid, top face + two sides -->
+  <path d="M368 292 L404 310 L532 246 L496 228 Z" fill="url(#steelTop)"/>
+  <path d="M368 292 L496 228 L496 246 L368 310 Z" fill="#b6a998"/>
+  <path d="M404 310 L532 246 L532 264 L404 328 Z" fill="#8b7f6d"/>
+  <path d="M368 292 L496 228" stroke="#fdf8f0" stroke-width="2" opacity=".7"/>
+
+  <!-- vent slots machined into the lid top, following the X axis -->
+  <g stroke="#4a4137" stroke-width="7" stroke-linecap="round" opacity=".62">
+    <line x1="270" y1="330" x2="372" y2="381"/>
+    <line x1="596" y1="318" x2="694" y2="367"/>
+  </g>
+
+  <!-- ================= CONTROL PANEL (right face) ================= -->
+  <path d="M500 570 L744 448 L744 462 L500 584 Z" fill="#2b2620" opacity=".5"/>
+  <!-- dial, skewed to the right-face plane -->
+  <g transform="translate(632,486) skewY(-26.57) scale(1,1.18)">
+    <circle cx="0" cy="0" r="27" fill="#1d1812" stroke="#d3c7b7" stroke-width="3"/>
+    <circle cx="0" cy="0" r="18" fill="#352d25"/>
+    <circle cx="0" cy="0" r="7" fill="#4d4439"/>
+    <line x1="0" y1="-8" x2="0" y2="-17" stroke="#ff5a1f" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+  <!-- indicator LED -->
+  <g transform="translate(574,516) skewY(-26.57) scale(1,1.18)">
+    <circle cx="0" cy="0" r="5" fill="#ff5a1f"/>
+    <circle cx="0" cy="0" r="10" fill="#ff5a1f" opacity=".3"/>
+  </g>
+
+  <!-- ================= CORD ================= -->
+  <path d="M768 468 C812 492 818 534 780 562 C754 582 768 606 804 612"
+        fill="none" stroke="#2b2620" stroke-width="9" stroke-linecap="round"/>
+  <path d="M768 468 C812 492 818 534 780 562 C754 582 768 606 804 612"
+        fill="none" stroke="#5f5446" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+</svg>
