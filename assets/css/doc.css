@@ -1,0 +1,13 @@
+/* long-form policy pages */
+.doc{padding:56px 0 88px;max-width:760px}
+.doc h1{font-family:var(--serif);font-size:clamp(30px,4vw,44px);margin-bottom:8px;letter-spacing:-.02em}
+.doc .meta{color:var(--muted);font-size:13px;margin-bottom:34px}
+.doc h2{font-family:var(--serif);font-size:22px;margin:34px 0 10px}
+.doc p,.doc li{color:var(--cream-dim);font-size:15.5px;margin-bottom:12px}
+.doc ul{padding-left:20px;margin-bottom:16px}
+.doc a{color:var(--ember-soft);text-decoration:underline;text-underline-offset:3px}
+.doc .callout{background:var(--ink-2);border:1px solid var(--line);border-left:3px solid var(--ember);
+  border-radius:10px;padding:18px 20px;margin:22px 0}
+.doc .callout p:last-child{margin-bottom:0}
+.back{display:inline-block;margin-bottom:26px;font-size:14px;color:var(--muted)}
+.back:hover{color:var(--cream)}

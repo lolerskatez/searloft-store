@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Searloft</title>
+<meta name="robots" content="index,follow">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/doc.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-in">
+  <a class="logo" href="index.html">SEAR<b>LOFT</b></a>
+  <button class="cart-btn" data-open-cart>Cart <span class="cart-count" data-cart-count hidden>0</span></button>
+</div></nav>
+<main class="wrap doc">
+  <a class="back" href="index.html">&larr; Back to store</a>
+  <h1>Contact</h1>
+  <p class="meta">Last updated December 7, 2026</p>
+
+  <div class="callout"><p>We answer every email within one business day, Monday to Friday.
+  Include your order number if you have one.</p></div>
+  <h2>Email</h2>
+  <p><a href="mailto:support@searloft.example">support@searloft.example</a> — orders, shipping,
+  returns, warranty</p>
+  <p><a href="mailto:orders@searloft.example">orders@searloft.example</a> — order questions</p>
+  <h2>Before you email</h2>
+  <ul>
+    <li>Tracking not updating? Give it 4 business days, then email us and we'll open a carrier trace.</li>
+    <li>Want a return? Read the <a href="returns.html">returns policy</a> first — it's faster.</li>
+    <li>Package marked delivered but missing? Check with neighbors, your building office, and the
+        carrier's local depot before contacting us.</li>
+  </ul>
+  <h2>Response times</h2>
+  <p>Weekdays: within 4 business hours. Weekends: Monday morning.</p>
+
+</main>
+<footer><div class="wrap">
+  <div class="foot-links">
+    <a href="shipping.html">Shipping</a><a href="returns.html">Returns</a>
+    <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <p class="disclaimer">&copy; 2026 Searloft.</p>
+</div></footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head"><h3>Your cart</h3><button class="x" data-close aria-label="Close">&times;</button></div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot" hidden>
+    <div class="tot"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+    <div class="tot"><span>Shipping</span><span class="free" id="cartShip">Free</span></div>
+    <div class="tot big"><span>Total</span><span id="cartTotal">$0.00</span></div>
+    <button class="cta" data-checkout>Secure checkout</button>
+    <small>Payments by Stripe</small>
+  </div>
+</aside>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

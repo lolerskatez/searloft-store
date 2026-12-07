@@ -1,0 +1,85 @@
+{
+  "brand": "SEARLOFT",
+  "tagline": "Real grill marks. Zero smoke alarm.",
+  "currency": "USD",
+  "offer_open": true,
+  "cutoff_note": "Order by Tue Dec 15 for delivery before Christmas",
+  "unit_economics_note": "cogs = product cost + consolidated shipping. Two-unit SKUs share one shipment, so per-unit margin improves on bundles.",
+  "products": [
+    {
+      "id": "grill-solo",
+      "name": "The Searloft Grill",
+      "short": "1 grill",
+      "price": 59.99,
+      "compare_at": 79.99,
+      "cogs": 23.29,
+      "per_unit": "1 grill",
+      "best": false,
+      "bullets": [
+        "Smokeless 1200W indoor grill — 400°F sear on your counter",
+        "Non-stick ceramic plate, dishwasher safe",
+        "Removable drip tray catches every drop of grease",
+        "Ships from a US warehouse in 1–2 business days",
+        "30-day no-hassle returns"
+      ],
+      "stripe_link": "REPLACE_WITH_STRIPE_LINK_SOLO"
+    },
+    {
+      "id": "grill-duo",
+      "name": "Searloft Duo",
+      "short": "2 grills",
+      "price": 99.99,
+      "compare_at": 119.98,
+      "cogs": 41.79,
+      "per_unit": "$50.00 each",
+      "best": true,
+      "bullets": [
+        "Two grills at $50.00 each — save $19.99",
+        "One for you, one for the person who steals yours",
+        "Perfect for couples and small kitchens",
+        "Both ship together, 1–2 business days",
+        "30-day no-hassle returns on both units"
+      ],
+      "stripe_link": "REPLACE_WITH_STRIPE_LINK_DUO"
+    },
+    {
+      "id": "grill-kit",
+      "name": "Duo + Sear Kit",
+      "short": "2 grills + kit",
+      "price": 119.99,
+      "compare_at": 139.97,
+      "cogs": 47.79,
+      "per_unit": "2 grills + accessory kit",
+      "best": false,
+      "bullets": [
+        "Two grills, plus the Sear Kit",
+        "Silicone tongs, basting brush, 30-recipe card deck",
+        "Everything you need for the first cookout indoors",
+        "Free US shipping, both units",
+        "30-day no-hassle returns"
+      ],
+      "stripe_link": "REPLACE_WITH_STRIPE_LINK_KIT"
+    }
+  ],
+  "shipping": {
+    "free_over": 0,
+    "us_days": "1–2 business days processing, 3–5 in transit"
+  },
+  "order_fallback_email": "orders@searloft.example",
+  "debug_show_links": false,
+  "guaranteed_cutoff": "2026-12-15",
+  "priority_addon": {
+    "id": "priority-ship",
+    "name": "Priority shipping",
+    "price": 12.95,
+    "cogs": 8.0,
+    "blurb": "USPS Priority instead of Ground — lands 2–3 days sooner",
+    "stripe_link": "REPLACE_WITH_STRIPE_LINK_PRIORITY"
+  },
+  "spares": {
+    "note": "We stock replacement plates and drip trays.",
+    "blurb": "A warped tray in month eight is a $12 fix, not a dead appliance.",
+    "price": 12.0,
+    "email": "support@searloft.example"
+  }
+}

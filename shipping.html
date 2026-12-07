@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shipping — Searloft</title>
+<meta name="robots" content="index,follow">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/doc.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-in">
+  <a class="logo" href="index.html">SEAR<b>LOFT</b></a>
+  <button class="cart-btn" data-open-cart>Cart <span class="cart-count" data-cart-count hidden>0</span></button>
+</div></nav>
+
+<main class="wrap doc">
+  <a class="back" href="index.html">&larr; Back to store</a>
+  <h1>Shipping</h1>
+  <p class="meta">Last updated December 7, 2026</p>
+
+  <div class="callout">
+    <p><strong>Holiday cutoff:</strong> order by <strong>Tuesday, December 15, 2026</strong> for delivery
+    before Christmas. We cannot guarantee delivery for orders placed after that date.</p>
+  </div>
+
+  <h2>Where we ship</h2>
+  <p>We currently ship to addresses in the 50 United States and Washington, D.C. We do not ship to
+  PO boxes, APO/FPO addresses, or internationally at this time.</p>
+
+  <h2>Processing and delivery</h2>
+  <ul>
+    <li>Orders placed before 2:00 pm ET on a business day are processed the same or next business day.</li>
+    <li>Transit time is typically <strong>3–5 business days</strong> after processing.</li>
+    <li>All orders ship from US warehouses. We do not ship from overseas.</li>
+    <li>Shipping is free on every order — the price you see at checkout is the price you pay,
+        plus applicable sales tax.</li>
+  </ul>
+
+  <h2>Tracking</h2>
+  <p>You'll receive a tracking number by email within one business day of your order being
+  processed. If tracking hasn't updated for more than 4 business days, email
+  <a href="mailto:support@searloft.example">support@searloft.example</a> and we'll open a carrier
+  trace for you.</p>
+
+  <h2>Lost or damaged packages</h2>
+  <p>If a package is marked delivered but you can't find it, check with neighbors and your building
+  office first, then contact us within 7 days. If an item arrives damaged, send a photo of the box
+  and the item within 48 hours and we'll ship a replacement at no cost.</p>
+
+  <h2>Sales tax</h2>
+  <p>Sales tax is calculated at checkout by Stripe based on your shipping address, as required by
+  state law. Searloft does not collect tax in states where it has no obligation.</p>
+</main>
+
+<footer><div class="wrap">
+  <div class="foot-links">
+    <a href="shipping.html">Shipping</a><a href="returns.html">Returns</a>
+    <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <p class="disclaimer">© 2026 Searloft.</p>
+</div></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head"><h3>Your cart</h3><button class="x" data-close aria-label="Close">&times;</button></div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot" hidden>
+    <div class="tot"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+    <div class="tot"><span>Shipping</span><span class="free" id="cartShip">Free</span></div>
+    <div class="tot big"><span>Total</span><span id="cartTotal">$0.00</span></div>
+    <button class="cta" data-checkout>Secure checkout</button>
+    <small>Payments by Stripe</small>
+  </div>
+</aside>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

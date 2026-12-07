@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — Searloft</title>
+<meta name="robots" content="index,follow">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/doc.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-in">
+  <a class="logo" href="index.html">SEAR<b>LOFT</b></a>
+  <button class="cart-btn" data-open-cart>Cart <span class="cart-count" data-cart-count hidden>0</span></button>
+</div></nav>
+<main class="wrap doc">
+  <a class="back" href="index.html">&larr; Back to store</a>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Last updated December 7, 2026</p>
+
+  <h2>What we collect</h2>
+  <ul>
+    <li><strong>Order details</strong> — name, shipping address, email, phone, and what you bought.
+        Collected by Stripe at checkout and shared with us to fulfill the order.</li>
+    <li><strong>Payment details</strong> — handled entirely by Stripe. We never see or store your
+        card number.</li>
+    <li><strong>Basic analytics</strong> — page views and referrer, if analytics is enabled. No
+        cross-site advertising profiles.</li>
+  </ul>
+  <h2>How we use it</h2>
+  <p>To process and ship your order, to handle returns and support requests, and to meet tax and
+  legal obligations. We do not sell personal information. We do not run retargeting pixels on
+  this site.</p>
+  <h2>Who we share it with</h2>
+  <ul>
+    <li><strong>Stripe</strong> — payment processing. <a href="https://stripe.com/privacy" rel="noopener">Stripe privacy policy</a>.</li>
+    <li><strong>Our fulfillment partner</strong> — the supplier who ships your order, receiving only
+        the data needed to deliver it.</li>
+    <li><strong>Carriers</strong> — USPS or UPS, for delivery.</li>
+  </ul>
+  <p>We never sell your data to data brokers.</p>
+  <h2>Your rights</h2>
+  <p>Email <a href="mailto:support@searloft.example">support@searloft.example</a> to request a copy
+  of your data, correction, or deletion. We respond within 30 days. California residents may
+  exercise CCPA rights through the same address; we do not sell personal information, so there is
+  nothing to opt out of.</p>
+  <h2>Cookies</h2>
+  <p>This site stores your cart in your browser's local storage so it survives a refresh. That's
+  it. No tracking cookies are set by default.</p>
+  <h2>Retention</h2>
+  <p>Order records are kept for seven years for tax purposes. Analytics data is kept for 14 months.</p>
+
+</main>
+<footer><div class="wrap">
+  <div class="foot-links">
+    <a href="shipping.html">Shipping</a><a href="returns.html">Returns</a>
+    <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <p class="disclaimer">&copy; 2026 Searloft.</p>
+</div></footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head"><h3>Your cart</h3><button class="x" data-close aria-label="Close">&times;</button></div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot" hidden>
+    <div class="tot"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+    <div class="tot"><span>Shipping</span><span class="free" id="cartShip">Free</span></div>
+    <div class="tot big"><span>Total</span><span id="cartTotal">$0.00</span></div>
+    <button class="cta" data-checkout>Secure checkout</button>
+    <small>Payments by Stripe</small>
+  </div>
+</aside>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

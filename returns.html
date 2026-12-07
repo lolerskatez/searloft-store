@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Returns & Refunds — Searloft</title>
+<meta name="robots" content="index,follow">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/doc.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-in">
+  <a class="logo" href="index.html">SEAR<b>LOFT</b></a>
+  <button class="cart-btn" data-open-cart>Cart <span class="cart-count" data-cart-count hidden>0</span></button>
+</div></nav>
+<main class="wrap doc">
+  <a class="back" href="index.html">&larr; Back to store</a>
+  <h1>Returns & Refunds</h1>
+  <p class="meta">Last updated December 7, 2026</p>
+
+  <div class="callout"><p><strong>The short version:</strong> 30 days from delivery, any reason,
+  prepaid label, refund to the original payment method. Opened and used is fine.</p></div>
+  <h2>How to start a return</h2>
+  <ol style="padding-left:20px;margin-bottom:16px">
+    <li>Email <a href="mailto:support@searloft.example">support@searloft.example</a> with your order number.</li>
+    <li>We reply within one business day with a prepaid USPS label.</li>
+    <li>Drop the package off. You don't need the original box, but please package it so it survives transit.</li>
+  </ol>
+  <h2>What we refund</h2>
+  <ul>
+    <li><strong>Full refund</strong> of the item price for returns started within 30 days of delivery.</li>
+    <li><strong>Shipping</strong> is free both ways on defective or incorrect items; on change-of-mind
+        returns the item price is refunded in full and we cover the return label.</li>
+    <li>Refunds land on the original card 3&ndash;5 business days after the unit reaches our warehouse.</li>
+  </ul>
+  <h2>Exchanges</h2>
+  <p>If you received the wrong item or a damaged one, email us a photo and we ship the correct item
+  the same day — no return required in most cases.</p>
+  <h2>What we can't accept</h2>
+  <ul>
+    <li>Returns started more than 30 days after delivery.</li>
+    <li>Items returned without contacting us first (we can't match them to an order).</li>
+    <li>Units with damage from misuse — drops, water in the base, or a cut cord.</li>
+  </ul>
+  <h2>Chargebacks</h2>
+  <p>If something went wrong, please email us before calling your bank. We resolve nearly every
+  issue within one business day, and a chargeback freezes the order for weeks.</p>
+
+</main>
+<footer><div class="wrap">
+  <div class="foot-links">
+    <a href="shipping.html">Shipping</a><a href="returns.html">Returns</a>
+    <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <p class="disclaimer">&copy; 2026 Searloft.</p>
+</div></footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head"><h3>Your cart</h3><button class="x" data-close aria-label="Close">&times;</button></div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot" hidden>
+    <div class="tot"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+    <div class="tot"><span>Shipping</span><span class="free" id="cartShip">Free</span></div>
+    <div class="tot big"><span>Total</span><span id="cartTotal">$0.00</span></div>
+    <button class="cta" data-checkout>Secure checkout</button>
+    <small>Payments by Stripe</small>
+  </div>
+</aside>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
