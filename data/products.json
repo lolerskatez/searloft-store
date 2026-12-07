@@ -4,6 +4,7 @@
   "currency": "USD",
   "offer_open": true,
   "cutoff_note": "Order by Tue Dec 15 for delivery before Christmas",
+  "cogs_verified": false,
   "unit_economics_note": "cogs = product cost + consolidated shipping. Two-unit SKUs share one shipment, so per-unit margin improves on bundles.",
   "products": [
     {
@@ -22,7 +23,8 @@
         "Ships from a US warehouse in 1–2 business days",
         "30-day no-hassle returns"
       ],
-      "stripe_link": "REPLACE_WITH_STRIPE_LINK_SOLO"
+      "stripe_link": "REPLACE_WITH_STRIPE_LINK_SOLO",
+      "units": 1
     },
     {
       "id": "grill-duo",
@@ -40,7 +42,8 @@
         "Both ship together, 1–2 business days",
         "30-day no-hassle returns on both units"
       ],
-      "stripe_link": "REPLACE_WITH_STRIPE_LINK_DUO"
+      "stripe_link": "REPLACE_WITH_STRIPE_LINK_DUO",
+      "units": 2
     },
     {
       "id": "grill-kit",
@@ -58,7 +61,8 @@
         "Free US shipping, both units",
         "30-day no-hassle returns"
       ],
-      "stripe_link": "REPLACE_WITH_STRIPE_LINK_KIT"
+      "stripe_link": "REPLACE_WITH_STRIPE_LINK_KIT",
+      "units": 2
     }
   ],
   "shipping": {
